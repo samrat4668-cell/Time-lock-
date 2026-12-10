@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">TimeLock</string>
+    <string name="desc">Sends you home when you open a locked app until the timer ends.</string>
+</resources>
